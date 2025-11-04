@@ -36,6 +36,13 @@
 
 .controlColumn {
   max-width: 50%;
+  @media screen and (width <= 800px) {
+    white-space: nowrap;
+    overflow-x: auto;
+    display: flex;
+    gap: 20px;
+    max-width: unset;
+  }
 }
 
 .perspectiveBar {

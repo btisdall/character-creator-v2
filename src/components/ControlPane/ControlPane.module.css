@@ -10,6 +10,9 @@
     to deal with it yet!
   */
   margin-bottom: 32px;
+  @media screen and (width <= 800px) {
+    width: 80%;
+  }
 }
 
 .title {
